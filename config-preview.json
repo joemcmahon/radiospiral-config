@@ -4,13 +4,13 @@
       "format": "static",
       "stations": [
         {
-          "name": "RadioSpiral",
-          "streamURL": "https://spiral.radio:8000/stream.mp3",
-          "imageURL": "https://spiral.radio/static/uploads/radiospiral/album_art.png",
+          "name": "RadioSpiral ONE",
+          "streamURL": "https://spiral.radio:8050/radio.mp3",
+          "imageURL": "https://spiral.radio/static/uploads/one/album_art.png",
           "desc": "captivating electronica",
-          "longDesc": "Our primary stream, featuring a selected set of our library of captivating electronica, 24/7.\nFeaturing live DJs and live performances, every day of the week.",
+          "longDesc": "Our primary channel, with an eclectic selection of music 24/7. We have shows and live performances from our many DJs and continuous music the rest of the time from Spud the Ambient Robot.",
           "serverName": "spiral.radio",
-          "shortCode": "radiospiral",
+          "shortCode": "one",
           "defaultDJ": "Spud the Ambient Robot"
         },
         {
@@ -32,16 +32,6 @@
           "serverName": "spiral.radio",
           "shortCode": "outer_limits",
           "defaultDJ": "Igor"
-        },
-        {
-          "name": "RadioSpiral ONE",
-          "streamURL": "https://spiral.radio:8050/radio.mp3",
-          "imageURL": "https://spiral.radio/static/uploads/one/album_art.png",
-          "desc": "captivating electronica",
-          "longDesc": "Our primary channel, with an eclectic selection of music 24/7. We have shows and live performances from our many DJs and continuous music the rest of the time from Spud the Ambient Robot.",
-          "serverName": "spiral.radio",
-          "shortCode": "one",
-          "defaultDJ": "Spud the Ambient Robot"
         },
         {
           "name": "Pulse",
