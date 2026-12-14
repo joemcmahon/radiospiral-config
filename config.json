@@ -3,13 +3,13 @@
     {
       "format": "azuracast",
       "server": "spiral.radio",
-      "exclude": ["rstest", "inner_sanctum", "outer_limits", "pulse", "one"]
+      "exclude": ["rstest", "inner_sanctum", "outer_limits", "pulse"]
     },
     {
       "format": "static",
       "stations": [
         {
-          "name": "RadioSpiral",
+          "name": "ONE",
           "streamURL": "https://spiral.radio:8000/stream.mp3",
           "imageURL": "https://raw.githubusercontent.com/joemcmahon/radiospiral-config/master/logo.png",
           "desc": "captivating electronica",
