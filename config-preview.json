@@ -4,7 +4,7 @@
       "format": "static",
       "stations": [
         {
-          "name": "RadioSpiral ONE",
+          "name": "ONE",
           "streamURL": "https://spiral.radio:8000/stream.mp3",
           "imageURL": "https://spiral.radio/static/uploads/one/album_art.png",
           "desc": "captivating electronica",
