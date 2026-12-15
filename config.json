@@ -11,7 +11,7 @@
         {
           "name": "ONE",
           "streamURL": "https://spiral.radio:8000/stream.mp3",
-          "imageURL": "https://raw.githubusercontent.com/joemcmahon/radiospiral-config/master/logo.png",
+          "imageURL": "https://raw.githubusercontent.com/joemcmahon/radiospiral-config/master/logo-one.png",
           "desc": "captivating electronica",
           "longDesc": "Our primary channel, with an eclectic selection of music 24/7. We have shows and live performances from our many DJs and continuous music the rest of the time from Spud the Ambient Robot.",
           "serverName": "spiral.radio",
