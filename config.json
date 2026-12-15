@@ -17,6 +17,16 @@
           "serverName": "spiral.radio",
           "shortCode": "one",
           "defaultDJ": "Spud the Ambient Robot"
+        },
+        {
+          "name": "Outer Limits",
+          "streamURL": "https://spiral.radio:8020/radio.mp3",
+          "imageURL": "https://spiral.radio/static/uploads/outer_limits/album_art.png",
+          "desc": "unusual, noisy, and unpredictable",
+          "longDesc": "unusual, noisy, and unpredictable",
+          "serverName": "spiral.radio",
+          "shortCode": "outer_limits",
+          "defaultDJ": "Igor"
         }
       ]
     }
