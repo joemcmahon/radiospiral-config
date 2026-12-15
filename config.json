@@ -21,7 +21,7 @@
         {
           "name": "Outer Limits",
           "streamURL": "https://spiral.radio:8020/radio.mp3",
-          "imageURL": "https://spiral.radio/static/uploads/outer_limits/album_art.png",
+          "imageURL": "https://raw.githubusercontent.com/joemcmahon/radiospiral-config/master/logo-outer-limits.png",
           "desc": "unusual, noisy, and unpredictable",
           "longDesc": "unusual, noisy, and unpredictable",
           "serverName": "spiral.radio",
