@@ -3,7 +3,7 @@
     {
       "format": "azuracast",
       "server": "spiral.radio",
-      "exclude": ["rstest", "inner_sanctum", "pulse"]
+      "exclude": ["rstest", "pulse"]
     },
     {
       "format": "static",
