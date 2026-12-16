@@ -27,6 +27,16 @@
           "serverName": "spiral.radio",
           "shortCode": "outer_limits",
           "defaultDJ": "Igor"
+        },
+        {
+          "name": "Inner Sanctum",
+          "streamURL": "https://spiral.radio:8010/radio.mp3",
+          "imageURL": "https://spiral.radio/static/uploads/inner_sanctum/album_art.png",
+          "desc": "deep listening",
+          "longDesc": "deep listening",
+          "serverName": "spiral.radio",
+          "shortCode": "inner_sanctum",
+          "defaultDJ": "Roshi"
         }
       ]
     }
