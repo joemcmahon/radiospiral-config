@@ -31,7 +31,7 @@
         {
           "name": "Inner Sanctum",
           "streamURL": "https://spiral.radio:8010/radio.mp3",
-          "imageURL": "https://spiral.radio/static/uploads/inner_sanctum/album_art.png",
+          "imageURL": "https://raw.githubusercontent.com/joemcmahon/radiospiral-config/master/logo-inner-sanctum.png",
           "desc": "deep listening",
           "longDesc": "deep listening",
           "serverName": "spiral.radio",
