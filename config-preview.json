@@ -36,7 +36,7 @@
         {
           "name": "Pulse",
           "streamURL": "https://spiral.radio:8040/radio.mp3",
-          "imageURL": "https://spiral.radio/static/uploads/pulse/album_art.png",
+          "imageURL": "https://raw.githubusercontent.com/joemcmahon/radiospiral-config/master/logo-pulse.png",
           "desc": "beats with a brain",
           "longDesc": "beats with a brain",
           "serverName": "spiral.radio",
