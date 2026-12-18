@@ -37,6 +37,16 @@
           "serverName": "spiral.radio",
           "shortCode": "inner_sanctum",
           "defaultDJ": "Roshi"
+        },
+        {
+          "name": "Pulse",
+          "streamURL": "https://spiral.radio:8040/radio.mp3",
+          "imageURL": "https://spiral.radio/static/uploads/pulse/album_art.png",
+          "desc": "beats with a brain",
+          "longDesc": "beats with a brain",
+          "serverName": "spiral.radio",
+          "shortCode": "pulse",
+          "defaultDJ": "Bop"
         }
       ]
     }
