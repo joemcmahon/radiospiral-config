@@ -8,7 +8,7 @@
           "streamURL": "https://spiral.radio:8000/stream.mp3",
           "imageURL": "https://raw.githubusercontent.com/joemcmahon/radiospiral-config/master/logo-one.png",
           "desc": "our famous mix of everything",
-          "longDesc": "An eclectic selection of music; this is where our shows from our many DJs and and live performances are; continuous music the rest of the time from Spud the Ambient Robot.",
+          "longDesc": "An eclectic selection of music -- this is where our shows from our many DJs and live performances are; continuous music the rest of the time from Spud the Ambient Robot.",
           "serverName": "spiral.radio",
           "shortCode": "one",
           "defaultDJ": "Spud"
