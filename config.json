@@ -3,7 +3,13 @@
     {
       "format": "azuracast",
       "server": "spiral.radio",
-      "exclude": ["rstest"]
+      "exclude": ["rstest"],
+      "defaultDJs": {
+        "one": "Spud",
+        "outer_limits": "Igor",
+        "inner_sanctum": "Roshi",
+        "pulse": "Bop"
+      }
     },
     {
       "format": "static",
@@ -16,7 +22,7 @@
           "longDesc": "An eclectic selection of music -- this is where our shows from our many DJs and live performances are; continuous music the rest of the time from Spud the Ambient Robot.",
           "serverName": "spiral.radio",
           "shortCode": "one",
-          "defaultDJ": "Spud the Ambient Robot"
+          "defaultDJ": "Spud"
         },
         {
           "name": "Outer Limits",
